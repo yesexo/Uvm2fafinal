@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Uvm seguro</string>
+    <string name="header_title">UVM Seguro</string>
+    <string name="logo_description">Logo UVM</string>
+    <string name="login_button_text">Iniciar Sesión con Correo UVM</string>
+</resources>

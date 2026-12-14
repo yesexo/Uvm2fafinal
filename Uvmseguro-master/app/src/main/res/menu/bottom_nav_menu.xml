@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@drawable/ic_home"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/nav_documento"
+        android:icon="@drawable/ic_document"
+        android:title="Documento" />
+    <item
+        android:id="@+id/nav_herramientas"
+        android:icon="@drawable/ic_tools"
+        android:title="Herramientas" />
+    <item
+        android:id="@+id/nav_alertas"
+        android:icon="@drawable/ic_security"
+        android:title="Seguridad" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_profile"
+        android:title="Perfil" />
+</menu>
